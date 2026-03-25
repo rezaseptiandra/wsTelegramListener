@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wsTelegramListener", "wsTelegramListener.csproj", "{62253A6B-2E38-45D8-8D3D-C76AF9E70892}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BillingBlockerRZ", "..\BillingBlockerRZ\BillingBlockerRZ.csproj", "{72DAAAC7-6654-421F-BD55-9BC7D5F8F9B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62253A6B-2E38-45D8-8D3D-C76AF9E70892}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62253A6B-2E38-45D8-8D3D-C76AF9E70892}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62253A6B-2E38-45D8-8D3D-C76AF9E70892}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62253A6B-2E38-45D8-8D3D-C76AF9E70892}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72DAAAC7-6654-421F-BD55-9BC7D5F8F9B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72DAAAC7-6654-421F-BD55-9BC7D5F8F9B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72DAAAC7-6654-421F-BD55-9BC7D5F8F9B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72DAAAC7-6654-421F-BD55-9BC7D5F8F9B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1228C6F-E73C-4545-818E-DF6FC2F98D85}
+	EndGlobalSection
+EndGlobal
